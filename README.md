@@ -43,7 +43,7 @@ Real-time web search for AI agents powered by [Octen](https://octen.ai). Deliver
 ## Links
 
 - [Octen Website](https://octen.ai)
-- [Octen API Documentation](https://docs.octen.ai/api-reference/web-search)
+- [Octen API Documentation](https://docs.octen.ai/api-reference/search)
 - [Octen Platform](https://octen.ai/platform)
 - [Source Code](https://github.com/OctenAI/dify-octen-search-plugin)
 
