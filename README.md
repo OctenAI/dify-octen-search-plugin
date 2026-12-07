@@ -1,5 +1,7 @@
 # Octen Search Plugin for Dify
 
+> **This plugin has moved.** Octen for Dify is now maintained at https://github.com/Octen-Team/dify-plugin-octen (version 0.1.1 and later: 11 tools, compatible with 0.0.x). This repository is archived and no longer maintained.
+
 Real-time web search for AI agents powered by [Octen](https://octen.ai). Delivers LLM-native search results with industry-leading latency (62ms P50).
 
 ## Features
